@@ -17,7 +17,7 @@ export default function Hero() {
         </p>
         <div className="hero-cta rise d3">
           <Button href="#contact" arrow>Start a project</Button>
-          <Button href="#services" variant="ghost">Explore services</Button>
+          <Button href="#products" variant="ghost">See our products</Button>
         </div>
         <div className="hero-meta rise d4">
           <span><i className="dot" />Booking projects for Q1 2027</span>

@@ -1,6 +1,7 @@
 // All copy, clients and figures are placeholders until the real Corvabyte content is confirmed.
 
 export const navLinks = [
+  { href: '#products', label: 'Products' },
   { href: '#process', label: 'Process' },
   { href: '#services', label: 'Services' },
   { href: '#work', label: 'Work' },
@@ -14,6 +15,122 @@ export const metrics = [
 ];
 
 export const clients = ['NPM', 'NODEJS', 'RUST', 'MONGODB', 'REACT', 'SQL SERVER', 'C#', 'PYTHON', 'JAVA', 'GO', 'PHP', 'SWIFT', 'KOTLIN', 'AI', 'DART', 'SCALA', 'PRIVATE AI'];
+
+// Corvabyte's own products. `featured` ones get a wide card with a preview.
+// An action has either an `href` (opens the product) or a `form` (opens the contact form about that product).
+export const products = [
+  {
+    id: 'frontstore',
+    featured: true,
+    name: 'FrontStore',
+    kind: 'Online store',
+    badge: '$200 / year',
+    title: 'Your own online store, ready to sell.',
+    text: 'Selling through chats means lost orders and the same questions all day. FrontStore gives your business its own shop: customers browse, choose and order from their phone, and you manage everything from yours.',
+    audience: 'For shops, home businesses and brands',
+    features: [
+      ['Your brand', 'Your logo, colors, store link and QR code, or your own domain.'],
+      ['Arabic and English', 'Customers switch language in one tap, with prices in dollars and lira.'],
+      ['Orders under control', 'Cash on delivery, delivery areas and fees, and Telegram or email alerts.'],
+      ['Room to grow', 'Discounts, coupon codes, stock tracking and sales reports are included.'],
+    ],
+    note: 'One yearly price. No setup fee.',
+    action: { label: 'Open your store', href: 'https://corvabyte.com/frontstore/' },
+  },
+  {
+    id: 'qrmenu',
+    featured: true,
+    name: 'QR Menu',
+    kind: 'Digital menu',
+    badge: 'Free for life',
+    title: 'A menu your guests open with one scan.',
+    text: 'No reprinting when a price changes and no app for guests to install. Update a dish, a photo or a price once, and every guest who scans your code sees the new menu.',
+    audience: 'For restaurants, cafés and bakeries',
+    features: [
+      ['A menu worth browsing', 'Photos, categories, sizes, search, tags and allergens.'],
+      ['Every guest’s language', 'Automatic translation that you approve, with full Arabic support.'],
+      ['Always up to date', 'Mark a dish as sold out or change a price in moments.'],
+      ['All your branches', 'Share one menu, then adjust prices and availability per branch.'],
+    ],
+    note: 'We set up your account, and the menu stays free.',
+    action: {
+      label: 'Get your free menu',
+      form: {
+        title: 'Get your free QR menu.',
+        intro: 'Leave your email or mobile number and tell us about your restaurant. We’ll set up your account.',
+        placeholder: 'Restaurant name, city and number of branches...',
+      },
+    },
+  },
+  {
+    id: 'inspectron',
+    name: 'Inspectron',
+    kind: 'Field inspections',
+    badge: 'For business',
+    title: 'Know the visit really happened.',
+    text: 'Inspectron helps cleaning and field-service companies plan site visits, guide their foremen and see the results. Each visit is backed by evidence instead of a paper checklist.',
+    features: [
+      'Location checks with QR or NFC scans on site',
+      'Your own checklists, with photos and findings',
+      'Works offline and syncs when the signal returns',
+      'Supervisor review, follow-up actions and PDF reports',
+    ],
+    action: {
+      label: 'Request a demo',
+      form: {
+        title: 'See Inspectron in action.',
+        intro: 'Leave your email or mobile number and a few words about your team. We’ll arrange a demo.',
+        placeholder: 'Your company, number of sites and field staff...',
+      },
+    },
+  },
+  {
+    id: 'corvacalendar',
+    name: 'CorvaCalendar',
+    kind: 'Family calendar',
+    badge: 'Coming soon',
+    soon: true,
+    title: 'One calendar for the whole home.',
+    text: 'School runs, doctor visits and family dinners in one shared place. Everyone sees what is planned, and adds to it, without another group chat.',
+    features: [
+      'Invite family members with a code or link',
+      'Share with everyone, or only the people you choose',
+      'Notes, reminders and shared checklists',
+      'Spots overlapping plans, in Arabic and English',
+    ],
+    action: {
+      label: 'Notify me',
+      form: {
+        title: 'Hear when CorvaCalendar opens.',
+        intro: 'Leave your email or mobile number and we’ll tell you when it’s open to the public.',
+        message: 'Please notify me when CorvaCalendar is available.',
+      },
+    },
+  },
+  {
+    id: 'family-account',
+    name: 'Family Account',
+    kind: 'Household money',
+    badge: 'Coming soon',
+    soon: true,
+    title: 'Know what you can safely spend today.',
+    text: 'Your bank balance doesn’t show the bills still to come. Family Account sets aside what you owe and shows the amount that is safe to spend until payday.',
+    features: [
+      'A clear “safe to spend” amount, updated as you go',
+      'Shared accounts, bills, budgets and savings goals',
+      'Check what a purchase would change before you buy',
+      'Add expenses offline, in four languages',
+    ],
+    action: {
+      label: 'Notify me',
+      form: {
+        title: 'Hear when Family Account opens.',
+        intro: 'Leave your email or mobile number and we’ll tell you when it’s open to the public.',
+        message: 'Please notify me when Family Account is available.',
+      },
+    },
+  },
+];
 
 export const steps = [
   {
